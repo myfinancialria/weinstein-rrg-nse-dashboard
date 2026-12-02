@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-01 11:32:10 IST",
-  "title": "Pre-market Technical Blog - 01 Dec 2026",
+  "generated_at": "2026-12-02 18:45:26 IST",
+  "title": "Pre-market Technical Blog - 02 Dec 2026",
   "headline": "Nifty pre-market bias is positive, with expected opening flat to mildly positive.",
   "probabilities": {
-    "up": 64,
-    "down": 27,
+    "up": 59,
+    "down": 32,
     "sideways": 9
   },
   "nifty": {
-    "close": 25879.45,
-    "change_5d_pct": 2.09,
-    "change_20d_pct": 12.26,
-    "ma20": 25171.72,
-    "ma50": 23774.05,
-    "ma200": 24006.37,
-    "rsi14": 62.05
+    "close": 25670.0,
+    "change_5d_pct": -0.58,
+    "change_20d_pct": 9.51,
+    "ma20": 25283.88,
+    "ma50": 23822.31,
+    "ma200": 24006.32,
+    "rsi14": 55.99
   },
   "cpr": {
-    "pivot": 25940.32,
-    "bc": 25909.88,
-    "tc": 25970.75,
-    "r1": 26016.28,
-    "r2": 26153.12,
-    "s1": 25803.48,
-    "s2": 25727.52,
-    "width_pct": 0.235
+    "pivot": 25673.55,
+    "bc": 25671.78,
+    "tc": 25675.33,
+    "r1": 25810.3,
+    "r2": 25950.6,
+    "s1": 25533.25,
+    "s2": 25396.5,
+    "width_pct": 0.014
   },
   "gift_nifty": {
     "level": null,
@@ -36,69 +36,69 @@
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "level": 7344.73,
-      "change_pct": 0.65
+      "level": 7404.2,
+      "change_pct": 0.81
     },
     {
       "name": "Dow Jones",
       "symbol": "^DJI",
-      "level": 50823.73,
-      "change_pct": 0.1
+      "level": 50935.33,
+      "change_pct": 0.22
     },
     {
       "name": "Nasdaq",
       "symbol": "^IXIC",
-      "level": 24479.21,
-      "change_pct": 1.45
+      "level": 24800.05,
+      "change_pct": 1.31
     },
     {
       "name": "FTSE 100",
       "symbol": "^FTSE",
-      "level": 10695.2,
-      "change_pct": -0.03
+      "level": 10855.87,
+      "change_pct": 0.65
     },
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
-      "level": 60424.4,
-      "change_pct": 0.59
+      "level": 60632.73,
+      "change_pct": 0.46
     },
     {
       "name": "Hang Seng",
       "symbol": "^HSI",
-      "level": 22763.85,
-      "change_pct": -0.61
+      "level": 22663.35,
+      "change_pct": -0.6
     },
     {
       "name": "Shanghai",
       "symbol": "000001.SS",
-      "level": 3654.26,
-      "change_pct": -0.55
+      "level": 3667.76,
+      "change_pct": 0.4
     },
     {
       "name": "USD/INR",
       "symbol": "INR=X",
-      "level": 91.92,
-      "change_pct": -1.15
+      "level": 92.98,
+      "change_pct": 0.77
     },
     {
       "name": "Brent Crude",
       "symbol": "BZ=F",
-      "level": 89.17,
-      "change_pct": -6.78
+      "level": 95.83,
+      "change_pct": 1.1
     },
     {
       "name": "Gold",
       "symbol": "GC=F",
-      "level": 3657.5,
-      "change_pct": -0.23
+      "level": 3659.1,
+      "change_pct": 0.87
     }
   ],
   "pattern_notes": [
     "Nifty is above 20 DMA, above 50 DMA, and above 200 DMA.",
-    "Last 5-session return is 2.09%, while last 20-session return is 12.26%.",
-    "CPR width is 0.235%; a narrow CPR can support trend expansion, while a wide CPR can invite range-bound action.",
-    "Immediate bullish confirmation improves above TC 25970.75 and R1 26016.28; weakness increases below BC 25909.88 and S1 25803.48."
+    "Last 5-session return is -0.58%, while last 20-session return is 9.51%.",
+    "CPR width is 0.014%; a narrow CPR can support trend expansion, while a wide CPR can invite range-bound action.",
+    "Immediate bullish confirmation improves above TC 25675.33 and R1 25810.3; weakness increases below BC 25671.78 and S1 25533.25."
   ],
   "blog_sections": [
     {
@@ -107,7 +107,7 @@
     },
     {
       "heading": "Technical View For The Day",
-      "body": "Above CPR top 25970.75, buyers have better control and the first upside zones are 26016.28 and 26153.12. Below CPR bottom 25909.88, sellers gain control and downside zones are 25803.48 and 25727.52. A sustained move around pivot 25940.32 can mean a range day."
+      "body": "Above CPR top 25675.33, buyers have better control and the first upside zones are 25810.3 and 25950.6. Below CPR bottom 25671.78, sellers gain control and downside zones are 25533.25 and 25396.5. A sustained move around pivot 25673.55 can mean a range day."
     },
     {
       "heading": "What Can Make The Market Go Up",
@@ -120,12 +120,47 @@
   ],
   "leading_industries": [
     {
+      "name": "Aerospace & Defense",
+      "rs_ratio": 100.2,
+      "rs_momentum": 102.52
+    },
+    {
       "name": "Meat Products including Poultry",
-      "rs_ratio": 100.41,
-      "rs_momentum": 102.35
+      "rs_ratio": 100.57,
+      "rs_momentum": 102.52
     }
   ],
   "fundamental_picks": [
+    {
+      "name": "Hind.Aeronautics",
+      "symbol": "HAL",
+      "industry": "Aerospace & Defense",
+      "score": 90.07
+    },
+    {
+      "name": "Bharat Electron",
+      "symbol": "BEL",
+      "industry": "Aerospace & Defense",
+      "score": 87.86
+    },
+    {
+      "name": "Garden Reach Sh.",
+      "symbol": "GRSE",
+      "industry": "Aerospace & Defense",
+      "score": 75.54
+    },
+    {
+      "name": "Astra Microwave",
+      "symbol": "ASTRAMICRO",
+      "industry": "Aerospace & Defense",
+      "score": 73.89
+    },
+    {
+      "name": "Zen Technologies",
+      "symbol": "ZENTEC",
+      "industry": "Aerospace & Defense",
+      "score": 72.87
+    },
     {
       "name": "SKM Egg Prod.",
       "symbol": "SKMEGGPROD",
@@ -146,13 +181,6 @@
     }
   ],
   "recent_nifty": [
-    {
-      "date": "2026-11-23",
-      "open": 25929.15,
-      "high": 25992.6,
-      "low": 25343.85,
-      "close": 25349.65
-    },
     {
       "date": "2026-11-25",
       "open": 25658.35,
@@ -186,7 +214,14 @@
       "open": 26032.95,
       "high": 26077.15,
       "low": 25864.35,
-      "close": 25879.45
+      "close": 25893.25
+    },
+    {
+      "date": "2026-12-02",
+      "open": 25800.7,
+      "high": 25813.85,
+      "low": 25536.8,
+      "close": 25670.0
     }
   ],
   "disclaimer": "Educational market note only; not investment advice. Confirm price action after market open and manage risk."
