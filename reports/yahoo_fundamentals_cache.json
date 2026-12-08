@@ -5318,5 +5318,24 @@
     "pe_ratio": 28.461111,
     "pb_ratio": 4.4522657,
     "peg_ratio": null
+  },
+  "CRAFTSMAN.NS": {
+    "company_description": "Craftsman Automation Limited operates as an engineering company in India. It operates through Powertrain, Aluminium Products, and Industrial & Engineering segments. The Powertrain segment manufactures engine parts, including cylinder blocks and cylinder heads, camshafts, transmission parts, gear box housings, turbo charges, and bearing caps. The Aluminium Products segment offers crank case and cylinder blocks for two wheelers, and engine and structural parts for passenger vehicles; gear box housings for heavy commercial vehicle; and aluminium casting products for power transmission applications. The Industrial & Engineering segment provides stationary racking for warehouses, V-stores, roll form products, and automated storage and retrieval systems; and SPM and material handling products, gears and gear boxes, tool rooms, mould bases, and sheet metals. The company offers metal and metal products; electricals or electronic machinery, railway or tramway locomotives, rolling stock, railway or tramway fixtures and fittings, and mechanical appliances; machining services; trades in marine engines, and hoists and cranes; and cast-iron products for stationary engines. It serves commercial vehicles, special utility vehicles, tractors, off-highway vehicles, two-wheelers, passenger vehicles, power transmission and distribution, automotive, foundries, railways, textile and printing machines, industrial engineering, fast moving consumer goods, e-commerce, food and beverages, logistics, pharmaceuticals, and electronics sectors. The company also exports its products. Craftsman Automation Limited was incorporated in 1986 and is based in Coimbatore, India.",
+    "website": "https://www.craftsmanautomation.com",
+    "yahoo_sector": "Consumer Cyclical",
+    "yahoo_industry": "Auto Parts",
+    "promoter_or_insider_holding_pct": 42.41,
+    "eps": 214.35,
+    "gross_margin_pct": 41.38,
+    "operating_margin_pct": 10.04,
+    "net_margin_pct": 5.46,
+    "roe_pct": 12.35,
+    "debt_to_equity": 70.635,
+    "current_ratio": 1.438,
+    "quick_ratio": 0.546,
+    "free_cash_flow_cr": -1847.44,
+    "pe_ratio": 58.749706,
+    "pb_ratio": 5.9764667,
+    "peg_ratio": 2.6
   }
 }

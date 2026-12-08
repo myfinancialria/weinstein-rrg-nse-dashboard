@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-05 04:13:46 IST",
-  "title": "Pre-market Technical Blog - 05 Dec 2026",
+  "generated_at": "2026-12-08 10:07:07 IST",
+  "title": "Pre-market Technical Blog - 08 Dec 2026",
   "headline": "Nifty pre-market bias is positive, with expected opening flat to mildly positive.",
   "probabilities": {
-    "up": 49,
-    "down": 42,
+    "up": 64,
+    "down": 27,
     "sideways": 9
   },
   "nifty": {
-    "close": 25648.5,
-    "change_5d_pct": -0.91,
-    "change_20d_pct": 7.72,
-    "ma20": 25375.76,
-    "ma50": 23868.35,
-    "ma200": 24005.23,
-    "rsi14": 55.08
+    "close": 25978.15,
+    "change_5d_pct": 0.33,
+    "change_20d_pct": 3.79,
+    "ma20": 25579.29,
+    "ma50": 24016.51,
+    "ma200": 24004.74,
+    "rsi14": 58.76
   },
   "cpr": {
-    "pivot": 25649.75,
-    "bc": 25649.12,
-    "tc": 25650.38,
-    "r1": 25818.75,
-    "r2": 25989.0,
-    "s1": 25479.5,
-    "s2": 25310.5,
-    "width_pct": 0.005
+    "pivot": 25947.22,
+    "bc": 25931.75,
+    "tc": 25962.68,
+    "r1": 26020.48,
+    "r2": 26062.82,
+    "s1": 25904.88,
+    "s2": 25831.62,
+    "width_pct": 0.119
   },
   "gift_nifty": {
     "level": null,
@@ -36,69 +36,69 @@
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "level": 7297.07,
-      "change_pct": -1.47
+      "level": 7222.54,
+      "change_pct": -1.02
     },
     {
       "name": "Dow Jones",
       "symbol": "^DJI",
-      "level": 50760.79,
-      "change_pct": -0.77
+      "level": 50420.6,
+      "change_pct": -0.67
     },
     {
       "name": "Nasdaq",
       "symbol": "^IXIC",
-      "level": 24186.78,
-      "change_pct": -2.37
+      "level": 23826.04,
+      "change_pct": -1.49
     },
     {
       "name": "FTSE 100",
       "symbol": "^FTSE",
-      "level": 10976.26,
-      "change_pct": 0.46
+      "level": 10976.9,
+      "change_pct": 0.01
     },
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
-      "level": 61609.9,
-      "change_pct": 1.61
+      "level": 59671.95,
+      "change_pct": 0.08
     },
     {
       "name": "Hang Seng",
       "symbol": "^HSI",
-      "level": 22536.62,
-      "change_pct": -0.56
+      "level": 22584.45,
+      "change_pct": 1.04
     },
     {
       "name": "Shanghai",
       "symbol": "000001.SS",
-      "level": 3664.02,
-      "change_pct": -0.1
+      "level": 3632.99,
+      "change_pct": 0.9
     },
     {
       "name": "USD/INR",
       "symbol": "INR=X",
-      "level": 92.96,
-      "change_pct": -0.03
+      "level": 92.51,
+      "change_pct": -0.5
     },
     {
       "name": "Brent Crude",
       "symbol": "BZ=F",
-      "level": 91.44,
-      "change_pct": -1.61
+      "level": 89.57,
+      "change_pct": -2.25
     },
     {
       "name": "Gold",
       "symbol": "GC=F",
-      "level": 3820.1,
-      "change_pct": 1.3
+      "level": 3796.4,
+      "change_pct": 0.35
     }
   ],
   "pattern_notes": [
     "Nifty is above 20 DMA, above 50 DMA, and above 200 DMA.",
-    "Last 5-session return is -0.91%, while last 20-session return is 7.72%.",
-    "CPR width is 0.005%; a narrow CPR can support trend expansion, while a wide CPR can invite range-bound action.",
-    "Immediate bullish confirmation improves above TC 25650.38 and R1 25818.75; weakness increases below BC 25649.12 and S1 25479.5."
+    "Last 5-session return is 0.33%, while last 20-session return is 3.79%.",
+    "CPR width is 0.119%; a narrow CPR can support trend expansion, while a wide CPR can invite range-bound action.",
+    "Immediate bullish confirmation improves above TC 25962.68 and R1 26020.48; weakness increases below BC 25931.75 and S1 25904.88."
   ],
   "blog_sections": [
     {
@@ -107,7 +107,7 @@
     },
     {
       "heading": "Technical View For The Day",
-      "body": "Above CPR top 25650.38, buyers have better control and the first upside zones are 25818.75 and 25989.0. Below CPR bottom 25649.12, sellers gain control and downside zones are 25479.5 and 25310.5. A sustained move around pivot 25649.75 can mean a range day."
+      "body": "Above CPR top 25962.68, buyers have better control and the first upside zones are 26020.48 and 26062.82. Below CPR bottom 25931.75, sellers gain control and downside zones are 25904.88 and 25831.62. A sustained move around pivot 25947.22 can mean a range day."
     },
     {
       "heading": "What Can Make The Market Go Up",
@@ -121,13 +121,18 @@
   "leading_industries": [
     {
       "name": "Aerospace & Defense",
-      "rs_ratio": 100.09,
-      "rs_momentum": 101.76
+      "rs_ratio": 100.23,
+      "rs_momentum": 102.07
+    },
+    {
+      "name": "Auto Components & Equipments",
+      "rs_ratio": 100.51,
+      "rs_momentum": 102.83
     },
     {
       "name": "Meat Products including Poultry",
-      "rs_ratio": 102.55,
-      "rs_momentum": 104.19
+      "rs_ratio": 101.34,
+      "rs_momentum": 101.08
     }
   ],
   "fundamental_picks": [
@@ -162,46 +167,25 @@
       "score": 72.87
     },
     {
-      "name": "SKM Egg Prod.",
-      "symbol": "SKMEGGPROD",
-      "industry": "Meat Products including Poultry",
-      "score": 86.16
+      "name": "Schaeffler India",
+      "symbol": "SCHAEFFLER",
+      "industry": "Auto Components & Equipments",
+      "score": 73.51
     },
     {
-      "name": "Venky's (India)",
-      "symbol": "VENKEYS",
-      "industry": "Meat Products including Poultry",
-      "score": 71.5
+      "name": "Uno Minda",
+      "symbol": "UNOMINDA",
+      "industry": "Auto Components & Equipments",
+      "score": 73.09
     },
     {
-      "name": "HMA Agro Inds.",
-      "symbol": "HMAAGRO",
-      "industry": "Meat Products including Poultry",
-      "score": 54.93
+      "name": "Bosch",
+      "symbol": "BOSCHLTD",
+      "industry": "Auto Components & Equipments",
+      "score": 71.41
     }
   ],
   "recent_nifty": [
-    {
-      "date": "2026-11-26",
-      "open": 25873.2,
-      "high": 25974.95,
-      "low": 25733.5,
-      "close": 25884.5
-    },
-    {
-      "date": "2026-11-27",
-      "open": 25839.25,
-      "high": 25909.15,
-      "low": 25565.9,
-      "close": 25607.2
-    },
-    {
-      "date": "2026-11-30",
-      "open": 25785.7,
-      "high": 26150.55,
-      "low": 25729.65,
-      "close": 26150.55
-    },
     {
       "date": "2026-12-01",
       "open": 26032.95,
@@ -222,6 +206,27 @@
       "high": 25820.0,
       "low": 25480.75,
       "close": 25648.5
+    },
+    {
+      "date": "2026-12-04",
+      "open": 25677.65,
+      "high": 25802.65,
+      "low": 25457.15,
+      "close": 25698.9
+    },
+    {
+      "date": "2026-12-07",
+      "open": 25726.9,
+      "high": 25921.2,
+      "low": 25677.0,
+      "close": 25921.2
+    },
+    {
+      "date": "2026-12-08",
+      "open": 25885.15,
+      "high": 25989.55,
+      "low": 25873.95,
+      "close": 25978.15
     }
   ],
   "disclaimer": "Educational market note only; not investment advice. Confirm price action after market open and manage risk."
