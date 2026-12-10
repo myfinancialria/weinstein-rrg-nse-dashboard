@@ -5337,5 +5337,24 @@
     "pe_ratio": 58.749706,
     "pb_ratio": 5.9764667,
     "peg_ratio": 2.6
+  },
+  "SANSERA.NS": {
+    "company_description": "Sansera Engineering Limited engages in the manufacture and sale of precision engineered components in India, Europe, the United States, and internationally. The company offers automotive components, such as connecting rods, rocker arms, finger followers, balancer shafts, gear shifter forks, suspension and steering parts, assembly components, aluminum parts, drivetrain and rotar parts, sprockets, adapters, rocker shafts, housing shift lever shafts, lever and arm shifts, shaft propellers, spacer input gears, shaft controls, braking system parts, tans axle parts, generator shafts, valve bridges, braking assembly parts, transmission parts, and chassis parts for two- wheelers, passenger vehicles, four-wheelers, and commercial vehicles, as well as crank shafts. It also provides non-automotive products, including off-road vehicles; industrial and stationery engines; agriculture; aerospace; and medical implants. In addition, the company offers forging and other related services. Sansera Engineering Limited was incorporated in 1981 and is based in Bengaluru, India.",
+    "website": "https://sansera.in",
+    "yahoo_sector": "Consumer Cyclical",
+    "yahoo_industry": "Auto Parts",
+    "promoter_or_insider_holding_pct": 29.02,
+    "eps": 61.55,
+    "gross_margin_pct": 58.31,
+    "operating_margin_pct": 13.32,
+    "net_margin_pct": 9.57,
+    "roe_pct": 12.56,
+    "debt_to_equity": 24.078,
+    "current_ratio": 1.469,
+    "quick_ratio": 0.736,
+    "free_cash_flow_cr": -288.22,
+    "pe_ratio": 86.62876,
+    "pb_ratio": 10.0549135,
+    "peg_ratio": 5.73
   }
 }

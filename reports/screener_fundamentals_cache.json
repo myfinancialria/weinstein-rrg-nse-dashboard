@@ -299,14 +299,14 @@
     "roe_pct": 14.4
   },
   "ATHERENERG": {
-    "_scraped": "2026-11-24",
+    "_scraped": "2026-12-10",
     "debt_to_equity": 22.4,
     "dividend_yield_pct": 0.0,
     "eps": -13.51,
     "free_cash_flow_cr": -1060.0,
     "net_margin_pct": -14.1,
     "operating_margin_pct": -11.0,
-    "pb_ratio": 18.32,
+    "pb_ratio": 18.9,
     "promoter_or_insider_holding_pct": 42.33,
     "qtr_profit_var_pct": 100.7,
     "qtr_sales_var_pct": 127.2,
@@ -2810,15 +2810,15 @@
     "roe_pct": 7.99
   },
   "PETRONET": {
-    "_scraped": "2026-11-12",
+    "_scraped": "2026-12-10",
     "debt_to_equity": 8.7,
-    "dividend_yield_pct": 2.99,
+    "dividend_yield_pct": 2.85,
     "eps": 30.9,
     "free_cash_flow_cr": 2231.0,
     "net_margin_pct": 13.9,
     "operating_margin_pct": 19.0,
-    "pb_ratio": 2.07,
-    "pe_ratio": 10.8,
+    "pb_ratio": 2.17,
+    "pe_ratio": 11.4,
     "promoter_or_insider_holding_pct": 50.0,
     "qtr_profit_var_pct": 51.3,
     "qtr_sales_var_pct": -34.6,
@@ -3179,6 +3179,22 @@
     "qtr_sales_var_pct": 27.6,
     "roce": 8.3,
     "roe_pct": 21.3
+  },
+  "SANSERA": {
+    "_scraped": "2026-12-10",
+    "debt_to_equity": 24.2,
+    "dividend_yield_pct": 0.07,
+    "eps": 61.7,
+    "free_cash_flow_cr": -123.0,
+    "net_margin_pct": 9.7,
+    "operating_margin_pct": 19.0,
+    "pb_ratio": 10.25,
+    "pe_ratio": 82.0,
+    "promoter_or_insider_holding_pct": 29.03,
+    "qtr_profit_var_pct": 53.5,
+    "qtr_sales_var_pct": 32.2,
+    "roce": 14.5,
+    "roe_pct": 11.8
   },
   "SANSTAR": {
     "_scraped": "2026-10-19",
@@ -4049,17 +4065,19 @@
     "roe_pct": 19.5
   },
   "VELS": {
-    "_scraped": "2026-08-05",
-    "debt_to_equity": 93.4,
+    "_scraped": "2026-12-10",
+    "debt_to_equity": 516.7,
     "dividend_yield_pct": 0.0,
     "eps": -17.07,
     "free_cash_flow_cr": -34.0,
-    "net_margin_pct": -1150.0,
-    "operating_margin_pct": -972.0,
-    "pb_ratio": 1.56,
+    "net_margin_pct": -2300.0,
+    "operating_margin_pct": -1448.0,
+    "pb_ratio": 2.47,
     "promoter_or_insider_holding_pct": 74.33,
-    "roce": -12.4,
-    "roe_pct": -36.4
+    "qtr_profit_var_pct": -400.0,
+    "qtr_sales_var_pct": 133.3,
+    "roce": -9.8,
+    "roe_pct": -44.5
   },
   "VENKEYS": {
     "_scraped": "2026-12-08",
