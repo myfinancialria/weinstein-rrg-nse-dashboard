@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-15 17:41:55 IST",
-  "title": "Pre-market Technical Blog - 15 Dec 2026",
-  "headline": "Nifty pre-market bias is positive, with expected opening flat to mildly positive.",
+  "generated_at": "2026-12-16 12:59:52 IST",
+  "title": "Pre-market Technical Blog - 16 Dec 2026",
+  "headline": "Nifty pre-market bias is negative, with expected opening flat to mildly positive.",
   "probabilities": {
-    "up": 54,
-    "down": 37,
+    "up": 43,
+    "down": 48,
     "sideways": 9
   },
   "nifty": {
-    "close": 25900.6,
-    "change_5d_pct": -0.13,
-    "change_20d_pct": 2.41,
-    "ma20": 25747.26,
-    "ma50": 24317.98,
-    "ma200": 24010.95,
-    "rsi14": 51.86
+    "close": 25693.95,
+    "change_5d_pct": -0.93,
+    "change_20d_pct": 1.59,
+    "ma20": 25736.93,
+    "ma50": 24313.85,
+    "ma200": 24009.91,
+    "rsi14": 47.39
   },
   "cpr": {
-    "pivot": 25922.02,
-    "bc": 25911.31,
-    "tc": 25932.72,
-    "r1": 26028.78,
-    "r2": 26156.97,
-    "s1": 25793.83,
-    "s2": 25687.07,
-    "width_pct": 0.083
+    "pivot": 25745.7,
+    "bc": 25719.82,
+    "tc": 25771.58,
+    "r1": 25828.65,
+    "r2": 25963.35,
+    "s1": 25611.0,
+    "s2": 25528.05,
+    "width_pct": 0.201
   },
   "gift_nifty": {
     "level": null,
@@ -54,51 +54,51 @@
     {
       "name": "FTSE 100",
       "symbol": "^FTSE",
-      "level": 10673.23,
-      "change_pct": -0.79
+      "level": 10757.7,
+      "change_pct": -0.31
     },
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
-      "level": 58198.21,
-      "change_pct": -0.83
+      "level": 58033.11,
+      "change_pct": -1.11
     },
     {
       "name": "Hang Seng",
       "symbol": "^HSI",
-      "level": 22126.36,
-      "change_pct": -0.92
+      "level": 21955.71,
+      "change_pct": -1.69
     },
     {
       "name": "Shanghai",
       "symbol": "000001.SS",
-      "level": 3627.56,
-      "change_pct": -0.14
+      "level": 3622.14,
+      "change_pct": -0.29
     },
     {
       "name": "USD/INR",
       "symbol": "INR=X",
-      "level": 91.99,
-      "change_pct": -0.42
+      "level": 92.0,
+      "change_pct": -0.19
     },
     {
       "name": "Brent Crude",
       "symbol": "BZ=F",
-      "level": 82.47,
-      "change_pct": -2.72
+      "level": 82.31,
+      "change_pct": -1.03
     },
     {
       "name": "Gold",
       "symbol": "GC=F",
-      "level": 3718.0,
-      "change_pct": 0.77
+      "level": 3697.2,
+      "change_pct": -1.09
     }
   ],
   "pattern_notes": [
-    "Nifty is above 20 DMA, above 50 DMA, and above 200 DMA.",
-    "Last 5-session return is -0.13%, while last 20-session return is 2.41%.",
-    "CPR width is 0.083%; a narrow CPR can support trend expansion, while a wide CPR can invite range-bound action.",
-    "Immediate bullish confirmation improves above TC 25932.72 and R1 26028.78; weakness increases below BC 25911.31 and S1 25793.83."
+    "Nifty is below 20 DMA, above 50 DMA, and above 200 DMA.",
+    "Last 5-session return is -0.93%, while last 20-session return is 1.59%.",
+    "CPR width is 0.201%; a narrow CPR can support trend expansion, while a wide CPR can invite range-bound action.",
+    "Immediate bullish confirmation improves above TC 25771.58 and R1 25828.65; weakness increases below BC 25719.82 and S1 25611.0."
   ],
   "blog_sections": [
     {
@@ -107,7 +107,7 @@
     },
     {
       "heading": "Technical View For The Day",
-      "body": "Above CPR top 25932.72, buyers have better control and the first upside zones are 26028.78 and 26156.97. Below CPR bottom 25911.31, sellers gain control and downside zones are 25793.83 and 25687.07. A sustained move around pivot 25922.02 can mean a range day."
+      "body": "Above CPR top 25771.58, buyers have better control and the first upside zones are 25828.65 and 25963.35. Below CPR bottom 25719.82, sellers gain control and downside zones are 25611.0 and 25528.05. A sustained move around pivot 25745.7 can mean a range day."
     },
     {
       "heading": "What Can Make The Market Go Up",
@@ -120,12 +120,52 @@
   ],
   "leading_industries": [
     {
+      "name": "Aerospace & Defense",
+      "rs_ratio": 100.01,
+      "rs_momentum": 100.86
+    },
+    {
       "name": "Auto Components & Equipments",
-      "rs_ratio": 101.71,
-      "rs_momentum": 103.26
+      "rs_ratio": 101.83,
+      "rs_momentum": 103.3
+    },
+    {
+      "name": "Meat Products including Poultry",
+      "rs_ratio": 100.48,
+      "rs_momentum": 100.12
     }
   ],
   "fundamental_picks": [
+    {
+      "name": "Hind.Aeronautics",
+      "symbol": "HAL",
+      "industry": "Aerospace & Defense",
+      "score": 90.07
+    },
+    {
+      "name": "Bharat Electron",
+      "symbol": "BEL",
+      "industry": "Aerospace & Defense",
+      "score": 87.86
+    },
+    {
+      "name": "Garden Reach Sh.",
+      "symbol": "GRSE",
+      "industry": "Aerospace & Defense",
+      "score": 75.54
+    },
+    {
+      "name": "Astra Microwave",
+      "symbol": "ASTRAMICRO",
+      "industry": "Aerospace & Defense",
+      "score": 73.89
+    },
+    {
+      "name": "Zen Technologies",
+      "symbol": "ZENTEC",
+      "industry": "Aerospace & Defense",
+      "score": 72.87
+    },
     {
       "name": "Schaeffler India",
       "symbol": "SCHAEFFLER",
@@ -143,18 +183,6 @@
       "symbol": "BOSCHLTD",
       "industry": "Auto Components & Equipments",
       "score": 71.41
-    },
-    {
-      "name": "Endurance Tech.",
-      "symbol": "ENDURANCE",
-      "industry": "Auto Components & Equipments",
-      "score": 71.13
-    },
-    {
-      "name": "Dhoot Transmission",
-      "symbol": "DHOOTTRANS",
-      "industry": "Auto Components & Equipments",
-      "score": 70.28
     }
   ],
   "recent_nifty": [
@@ -194,11 +222,11 @@
       "close": 25931.5
     },
     {
-      "date": "2026-12-15",
-      "open": 26017.2,
-      "high": 26050.2,
-      "low": 25815.25,
-      "close": 25900.6
+      "date": "2026-12-16",
+      "open": 25791.15,
+      "high": 25880.4,
+      "low": 25662.75,
+      "close": 25693.95
     }
   ],
   "disclaimer": "Educational market note only; not investment advice. Confirm price action after market open and manage risk."
