@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-17 04:17:07 IST",
-  "title": "Pre-market Technical Blog - 17 Dec 2026",
+  "generated_at": "2026-12-18 01:26:21 IST",
+  "title": "Pre-market Technical Blog - 18 Dec 2026",
   "headline": "Nifty pre-market bias is positive, with expected opening flat to mildly positive.",
   "probabilities": {
-    "up": 58,
-    "down": 33,
+    "up": 49,
+    "down": 42,
     "sideways": 9
   },
   "nifty": {
-    "close": 25900.6,
-    "change_5d_pct": -0.13,
-    "change_20d_pct": 2.41,
-    "ma20": 25747.26,
-    "ma50": 24317.98,
-    "ma200": 24010.95,
-    "rsi14": 51.86
+    "close": 25666.7,
+    "change_5d_pct": -1.14,
+    "change_20d_pct": 1.1,
+    "ma20": 25761.23,
+    "ma50": 24382.88,
+    "ma200": 24011.42,
+    "rsi14": 45.38
   },
   "cpr": {
-    "pivot": 25922.02,
-    "bc": 25911.31,
-    "tc": 25932.72,
-    "r1": 26028.78,
-    "r2": 26156.97,
-    "s1": 25793.83,
-    "s2": 25687.07,
-    "width_pct": 0.083
+    "pivot": 25728.03,
+    "bc": 25697.37,
+    "tc": 25758.7,
+    "r1": 25819.07,
+    "r2": 25971.43,
+    "s1": 25575.67,
+    "s2": 25484.63,
+    "width_pct": 0.239
   },
   "gift_nifty": {
     "level": null,
@@ -36,69 +36,69 @@
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "level": 6974.08,
-      "change_pct": 1.17
+      "level": 7185.91,
+      "change_pct": 3.04
     },
     {
       "name": "Dow Jones",
       "symbol": "^DJI",
-      "level": 47916.42,
-      "change_pct": 0.43
+      "level": 48913.67,
+      "change_pct": 2.08
     },
     {
       "name": "Nasdaq",
       "symbol": "^IXIC",
-      "level": 23448.5,
-      "change_pct": 1.48
+      "level": 24396.62,
+      "change_pct": 4.04
     },
     {
       "name": "FTSE 100",
       "symbol": "^FTSE",
-      "level": 10496.61,
-      "change_pct": -1.02
+      "level": 10596.25,
+      "change_pct": 0.95
     },
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
-      "level": 58198.21,
-      "change_pct": -0.83
+      "level": 58033.11,
+      "change_pct": -0.28
     },
     {
       "name": "Hang Seng",
       "symbol": "^HSI",
-      "level": 22126.36,
-      "change_pct": -0.92
+      "level": 21956.81,
+      "change_pct": -0.77
     },
     {
       "name": "Shanghai",
       "symbol": "000001.SS",
-      "level": 3627.56,
-      "change_pct": -0.14
+      "level": 3622.14,
+      "change_pct": -0.15
     },
     {
       "name": "USD/INR",
       "symbol": "INR=X",
-      "level": 92.08,
-      "change_pct": -0.11
+      "level": 92.28,
+      "change_pct": 0.3
     },
     {
       "name": "Brent Crude",
       "symbol": "BZ=F",
-      "level": 84.89,
-      "change_pct": 2.07
+      "level": 87.4,
+      "change_pct": 1.42
     },
     {
       "name": "Gold",
       "symbol": "GC=F",
-      "level": 3676.5,
-      "change_pct": -1.65
+      "level": 3730.4,
+      "change_pct": 2.52
     }
   ],
   "pattern_notes": [
-    "Nifty is above 20 DMA, above 50 DMA, and above 200 DMA.",
-    "Last 5-session return is -0.13%, while last 20-session return is 2.41%.",
-    "CPR width is 0.083%; a narrow CPR can support trend expansion, while a wide CPR can invite range-bound action.",
-    "Immediate bullish confirmation improves above TC 25932.72 and R1 26028.78; weakness increases below BC 25911.31 and S1 25793.83."
+    "Nifty is below 20 DMA, above 50 DMA, and above 200 DMA.",
+    "Last 5-session return is -1.14%, while last 20-session return is 1.1%.",
+    "CPR width is 0.239%; a narrow CPR can support trend expansion, while a wide CPR can invite range-bound action.",
+    "Immediate bullish confirmation improves above TC 25758.7 and R1 25819.07; weakness increases below BC 25697.37 and S1 25575.67."
   ],
   "blog_sections": [
     {
@@ -107,7 +107,7 @@
     },
     {
       "heading": "Technical View For The Day",
-      "body": "Above CPR top 25932.72, buyers have better control and the first upside zones are 26028.78 and 26156.97. Below CPR bottom 25911.31, sellers gain control and downside zones are 25793.83 and 25687.07. A sustained move around pivot 25922.02 can mean a range day."
+      "body": "Above CPR top 25758.7, buyers have better control and the first upside zones are 25819.07 and 25971.43. Below CPR bottom 25697.37, sellers gain control and downside zones are 25575.67 and 25484.63. A sustained move around pivot 25728.03 can mean a range day."
     },
     {
       "heading": "What Can Make The Market Go Up",
@@ -121,8 +121,8 @@
   "leading_industries": [
     {
       "name": "Auto Components & Equipments",
-      "rs_ratio": 101.74,
-      "rs_momentum": 103.25
+      "rs_ratio": 101.81,
+      "rs_momentum": 103.06
     }
   ],
   "fundamental_picks": [
@@ -159,13 +159,6 @@
   ],
   "recent_nifty": [
     {
-      "date": "2026-12-08",
-      "open": 25885.15,
-      "high": 26142.05,
-      "low": 25873.95,
-      "close": 25935.35
-    },
-    {
       "date": "2026-12-09",
       "open": 25937.9,
       "high": 26041.85,
@@ -199,6 +192,13 @@
       "high": 26050.2,
       "low": 25815.25,
       "close": 25900.6
+    },
+    {
+      "date": "2026-12-16",
+      "open": 25791.15,
+      "high": 25880.4,
+      "low": 25637.0,
+      "close": 25666.7
     }
   ],
   "disclaimer": "Educational market note only; not investment advice. Confirm price action after market open and manage risk."
