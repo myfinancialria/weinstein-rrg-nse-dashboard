@@ -5356,5 +5356,43 @@
     "pe_ratio": 86.62876,
     "pb_ratio": 10.0549135,
     "peg_ratio": 5.73
+  },
+  "LALBABA.NS": {
+    "company_description": "Lalbaba Engineering Limited manufactures seamless tubes, precision forgings, and integrated rail systems. It serves critical applications across railways, automotive, energy, and industrial infrastructure sectors in India. The company was founded in 1964 and is based in Howrah, India. Lalbaba Engineering Limited is a subsidiary of Lbic Engineering Private Limited.",
+    "website": "https://lalbabagroup.com",
+    "yahoo_sector": "Industrials",
+    "yahoo_industry": "Railroads",
+    "promoter_or_insider_holding_pct": null,
+    "eps": null,
+    "gross_margin_pct": 40.85,
+    "operating_margin_pct": 10.69,
+    "net_margin_pct": 5.29,
+    "roe_pct": 26.04,
+    "debt_to_equity": 131.069,
+    "current_ratio": 1.05,
+    "quick_ratio": 0.494,
+    "free_cash_flow_cr": -43.53,
+    "pe_ratio": null,
+    "pb_ratio": 20.550129,
+    "peg_ratio": null
+  },
+  "POONAWALLA.NS": {
+    "company_description": "Poonawalla Fincorp Limited, a non-banking finance company, provides consumer and MSME financing services in India. The company offers prime personal, gold, education, consumer durable, commercial vehicle, shopkeeper, instant consumer, pre-owned car, business, mid-market, machinery and medical equipment, and professional loans, and loan against property, as well as NBFC lending. It also provides supply chain financing and credit leasing services. In addition, the company offers insurance services. It serves individuals, salaried and self-employed professionals, students, proprietorship, MSMEs, OPCs, partnership firms, LLPs, private and public companies, private and public trusts, and society. The company was formerly known as Magma Fincorp Limited and changed its name to Poonawalla Fincorp Limited in July 2021. The company was incorporated in 1978 and is based in Mumbai, India. Poonawalla Fincorp Limited operates as a subsidiary of Rising Sun Holdings Pvt Ltd.",
+    "website": "https://poonawallafincorp.com",
+    "yahoo_sector": "Financial Services",
+    "yahoo_industry": "Credit Services",
+    "promoter_or_insider_holding_pct": 56.36,
+    "eps": 12.79,
+    "gross_margin_pct": 99.89,
+    "operating_margin_pct": 35.58,
+    "net_margin_pct": 26.74,
+    "roe_pct": 9.21,
+    "debt_to_equity": 431.207,
+    "current_ratio": 48.517,
+    "quick_ratio": 48.438,
+    "free_cash_flow_cr": null,
+    "pe_ratio": 42.392494,
+    "pb_ratio": 3.4606452,
+    "peg_ratio": 2.37
   }
 }
