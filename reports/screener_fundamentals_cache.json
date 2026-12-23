@@ -2917,20 +2917,20 @@
     "roe_pct": 23.0
   },
   "POLYMED": {
-    "_scraped": "2026-10-05",
-    "debt_to_equity": 11.4,
-    "dividend_yield_pct": 0.22,
-    "eps": 31.09,
+    "_scraped": "2026-12-23",
+    "debt_to_equity": 12.6,
+    "dividend_yield_pct": 0.17,
+    "eps": 31.42,
     "free_cash_flow_cr": -59.0,
-    "net_margin_pct": 15.7,
+    "net_margin_pct": 14.8,
     "operating_margin_pct": 23.0,
-    "pb_ratio": 5.29,
-    "pe_ratio": 51.3,
-    "promoter_or_insider_holding_pct": 62.42,
-    "qtr_profit_var_pct": -8.6,
-    "qtr_sales_var_pct": 30.3,
+    "pb_ratio": 6.21,
+    "pe_ratio": 64.2,
+    "promoter_or_insider_holding_pct": 62.41,
+    "qtr_profit_var_pct": 3.3,
+    "qtr_sales_var_pct": 30.9,
     "roce": 12.5,
-    "roe_pct": 9.02
+    "roe_pct": 9.8
   },
   "POONAWALLA": {
     "_scraped": "2026-12-18",

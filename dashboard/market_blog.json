@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23 02:32:39 IST",
-  "title": "Pre-market Technical Blog - 23 Dec 2026",
+  "generated_at": "2026-12-24 02:24:03 IST",
+  "title": "Pre-market Technical Blog - 24 Dec 2026",
   "headline": "Nifty pre-market bias is positive, with expected opening flat to mildly positive.",
   "probabilities": {
-    "up": 49,
-    "down": 42,
+    "up": 54,
+    "down": 37,
     "sideways": 9
   },
   "nifty": {
@@ -36,26 +36,26 @@
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "level": 7318.1,
-      "change_pct": -0.42
+      "level": 7374.38,
+      "change_pct": 0.34
     },
     {
       "name": "Dow Jones",
       "symbol": "^DJI",
-      "level": 49781.58,
-      "change_pct": -0.04
+      "level": 50101.16,
+      "change_pct": 0.61
     },
     {
       "name": "Nasdaq",
       "symbol": "^IXIC",
-      "level": 24745.98,
-      "change_pct": -1.08
+      "level": 25003.0,
+      "change_pct": -0.06
     },
     {
       "name": "FTSE 100",
       "symbol": "^FTSE",
-      "level": 10802.32,
-      "change_pct": 0.45
+      "level": 10907.42,
+      "change_pct": 1.43
     },
     {
       "name": "Nikkei 225",
@@ -78,20 +78,20 @@
     {
       "name": "USD/INR",
       "symbol": "INR=X",
-      "level": 92.78,
-      "change_pct": 0.52
+      "level": 92.83,
+      "change_pct": 0.5
     },
     {
       "name": "Brent Crude",
       "symbol": "BZ=F",
-      "level": 91.4,
-      "change_pct": 0.87
+      "level": 88.57,
+      "change_pct": -5.68
     },
     {
       "name": "Gold",
       "symbol": "GC=F",
-      "level": 3614.2,
-      "change_pct": -0.6
+      "level": 3631.1,
+      "change_pct": 0.66
     }
   ],
   "pattern_notes": [
@@ -121,27 +121,22 @@
   "leading_industries": [
     {
       "name": "2/3 Wheelers",
-      "rs_ratio": 100.64,
-      "rs_momentum": 104.38
+      "rs_ratio": 100.72,
+      "rs_momentum": 104.36
     },
     {
       "name": "Aerospace & Defense",
-      "rs_ratio": 100.83,
-      "rs_momentum": 102.68
-    },
-    {
-      "name": "Aluminium",
-      "rs_ratio": 100.57,
-      "rs_momentum": 102.89
+      "rs_ratio": 100.86,
+      "rs_momentum": 102.76
     },
     {
       "name": "Auto Components & Equipments",
-      "rs_ratio": 101.05,
+      "rs_ratio": 101.06,
       "rs_momentum": 101.99
     },
     {
       "name": "Other Industrial Products",
-      "rs_ratio": 100.17,
+      "rs_ratio": 100.16,
       "rs_momentum": 102.72
     }
   ],
