@@ -5394,5 +5394,24 @@
     "pe_ratio": 42.392494,
     "pb_ratio": 3.4606452,
     "peg_ratio": 2.37
+  },
+  "FORCEMOT.NS": {
+    "company_description": "Force Motors Limited, an integrated automobile company, designs, develops, manufactures, and sells a range of automotive components, aggregates, and vehicles in India. The company provides passenger vehicles, ambulances, school buses, and delivery van; small commercial, light commercial, multi utility vehicles, special vehicles, and spare parts; special utility vehicles, such as mobile medical units, police vans, prison vans, troop carriers, and safari vehicles; and agricultural tractors. Its product portfolio consists of urbania, a ground-up modular monocoque van platform for shared urban mobility; traveller, a platform that caters to passenger transport, cargo delivery, ambulances, and school buses; monobus; trax, a rugged utility vehicle platform for rural and last mile transport; special application vehicles; gurkha off-road vehicle; and electric vehicles. In addition, the company offers shared mobility solutions, commercial fleets, specialized transport, and defense solutions. It exports its products to various countries in the Middle East, Asia, Latin America, and Africa. The company was incorporated in 1958 and is based in Pune, India. Force Motors Limited operates as a subsidiary of Jaya Hind Industries Pvt. Ltd.",
+    "website": "https://www.forcemotors.com",
+    "yahoo_sector": "Consumer Cyclical",
+    "yahoo_industry": "Auto Manufacturers",
+    "promoter_or_insider_holding_pct": 63.24,
+    "eps": 906.98,
+    "gross_margin_pct": 29.66,
+    "operating_margin_pct": 12.55,
+    "net_margin_pct": 11.9,
+    "roe_pct": 29.33,
+    "debt_to_equity": null,
+    "current_ratio": 1.809,
+    "quick_ratio": 0.503,
+    "free_cash_flow_cr": 337.61,
+    "pe_ratio": 29.245409,
+    "pb_ratio": 7.536111,
+    "peg_ratio": 0.49
   }
 }

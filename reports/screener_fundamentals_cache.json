@@ -1257,6 +1257,22 @@
     "roce": 11.4,
     "roe_pct": 8.91
   },
+  "FORCEMOT": {
+    "_scraped": "2026-12-24",
+    "debt_to_equity": 0.0,
+    "dividend_yield_pct": 0.19,
+    "eps": 906.99,
+    "free_cash_flow_cr": 761.0,
+    "net_margin_pct": 11.9,
+    "operating_margin_pct": 15.0,
+    "pb_ratio": 7.54,
+    "pe_ratio": 33.5,
+    "promoter_or_insider_holding_pct": 61.63,
+    "qtr_profit_var_pct": -16.2,
+    "qtr_sales_var_pct": 40.6,
+    "roce": 36.0,
+    "roe_pct": 29.2
+  },
   "FUSION": {
     "_scraped": "2026-07-11",
     "dividend_yield_pct": 0.0,
