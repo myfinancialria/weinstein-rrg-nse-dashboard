@@ -767,15 +767,15 @@
     "roe_pct": 32.6
   },
   "CRAFTSMAN": {
-    "_scraped": "2026-12-22",
+    "_scraped": "2026-12-29",
     "debt_to_equity": 70.6,
-    "dividend_yield_pct": 0.09,
+    "dividend_yield_pct": 0.08,
     "eps": 209.83,
     "free_cash_flow_cr": -647.0,
     "net_margin_pct": 5.5,
     "operating_margin_pct": 15.0,
-    "pb_ratio": 6.25,
-    "pe_ratio": 64.9,
+    "pb_ratio": 6.47,
+    "pe_ratio": 67.3,
     "promoter_or_insider_holding_pct": 42.41,
     "qtr_profit_var_pct": 68.1,
     "qtr_sales_var_pct": 47.1,
@@ -1796,6 +1796,22 @@
     "roce": 16.2,
     "roe_pct": 19.1
   },
+  "HYUNDAI": {
+    "_scraped": "2026-12-29",
+    "debt_to_equity": 3.1,
+    "dividend_yield_pct": 1.16,
+    "eps": 56.3,
+    "free_cash_flow_cr": 3070.0,
+    "net_margin_pct": 6.2,
+    "operating_margin_pct": 10.0,
+    "pb_ratio": 7.21,
+    "pe_ratio": 32.2,
+    "promoter_or_insider_holding_pct": 82.5,
+    "qtr_profit_var_pct": -23.9,
+    "qtr_sales_var_pct": 18.5,
+    "roce": 38.4,
+    "roe_pct": 29.9
+  },
   "ICICIAMC": {
     "_scraped": "2026-09-15",
     "dividend_yield_pct": 0.89,
@@ -2248,6 +2264,22 @@
     "roce": 26.6,
     "roe_pct": 24.6
   },
+  "M&M": {
+    "_scraped": "2026-12-29",
+    "debt_to_equity": 157.4,
+    "dividend_yield_pct": 0.95,
+    "eps": 155.87,
+    "free_cash_flow_cr": 2545.0,
+    "net_margin_pct": 9.6,
+    "operating_margin_pct": 19.0,
+    "pb_ratio": 4.39,
+    "pe_ratio": 21.4,
+    "promoter_or_insider_holding_pct": 18.39,
+    "qtr_profit_var_pct": 30.3,
+    "qtr_sales_var_pct": 24.8,
+    "roce": 15.1,
+    "roe_pct": 20.3
+  },
   "MAANALU": {
     "_scraped": "2026-12-22",
     "debt_to_equity": 6.2,
@@ -2305,6 +2337,22 @@
     "roce": 29.2,
     "roe_pct": 21.6
   },
+  "MARUTI": {
+    "_scraped": "2026-12-29",
+    "debt_to_equity": 0.1,
+    "dividend_yield_pct": 1.08,
+    "eps": 427.83,
+    "free_cash_flow_cr": 8754.0,
+    "net_margin_pct": 6.5,
+    "operating_margin_pct": 10.0,
+    "pb_ratio": 3.74,
+    "pe_ratio": 30.3,
+    "promoter_or_insider_holding_pct": 58.72,
+    "qtr_profit_var_pct": -26.4,
+    "qtr_sales_var_pct": 26.0,
+    "roce": 18.9,
+    "roe_pct": 14.3
+  },
   "MCL": {
     "_scraped": "2026-09-09",
     "debt_to_equity": 82.4,
@@ -2336,6 +2384,22 @@
     "qtr_sales_var_pct": 48.2,
     "roce": 11.1,
     "roe_pct": 8.76
+  },
+  "MERCURYEV": {
+    "_scraped": "2026-12-29",
+    "debt_to_equity": 15.7,
+    "dividend_yield_pct": 0.0,
+    "eps": 0.24,
+    "free_cash_flow_cr": -55.0,
+    "net_margin_pct": 3.7,
+    "operating_margin_pct": 9.0,
+    "pb_ratio": 1.96,
+    "pe_ratio": 125.0,
+    "promoter_or_insider_holding_pct": 55.36,
+    "qtr_profit_var_pct": -9.3,
+    "qtr_sales_var_pct": -11.5,
+    "roce": 2.52,
+    "roe_pct": 1.58
   },
   "MGL": {
     "_scraped": "2026-10-08",
@@ -2714,6 +2778,22 @@
     "qtr_sales_var_pct": -39.0,
     "roce": -19.9,
     "roe_pct": -43.2
+  },
+  "OLECTRA": {
+    "_scraped": "2026-12-29",
+    "debt_to_equity": 21.1,
+    "dividend_yield_pct": 0.06,
+    "eps": 22.02,
+    "free_cash_flow_cr": -55.0,
+    "net_margin_pct": 7.1,
+    "operating_margin_pct": 14.0,
+    "pb_ratio": 6.28,
+    "pe_ratio": 45.4,
+    "promoter_or_insider_holding_pct": 50.02,
+    "qtr_profit_var_pct": 6.1,
+    "qtr_sales_var_pct": 4.6,
+    "roce": 21.0,
+    "roe_pct": 15.6
   },
   "ONEPOINT": {
     "_scraped": "2026-12-21",
@@ -3584,17 +3664,18 @@
     "roe_pct": 4.7
   },
   "STARHEALTH": {
-    "_scraped": "2026-09-07",
-    "debt_to_equity": 6.2,
+    "_scraped": "2026-12-29",
+    "debt_to_equity": 0.7,
     "dividend_yield_pct": 0.0,
-    "eps": 14.34,
+    "eps": 17.91,
     "free_cash_flow_cr": 1797.0,
-    "net_margin_pct": 4.4,
-    "operating_margin_pct": 6.0,
-    "pe_ratio": 39.5,
+    "net_margin_pct": 5.3,
+    "operating_margin_pct": 7.0,
+    "pb_ratio": 3.67,
+    "pe_ratio": 36.3,
     "promoter_or_insider_holding_pct": 58.01,
-    "qtr_profit_var_pct": 25.6,
-    "qtr_sales_var_pct": 13.2,
+    "qtr_profit_var_pct": 231.2,
+    "qtr_sales_var_pct": 17.1,
     "roce": 9.69,
     "roe_pct": 7.61
   },
@@ -3883,6 +3964,22 @@
     "qtr_sales_var_pct": 34.8,
     "roce": 118.0,
     "roe_pct": 89.5
+  },
+  "TMPV": {
+    "_scraped": "2026-12-29",
+    "debt_to_equity": 84.4,
+    "dividend_yield_pct": 1.21,
+    "eps": -6.69,
+    "free_cash_flow_cr": -23195.0,
+    "net_margin_pct": -0.6,
+    "operating_margin_pct": 6.0,
+    "pb_ratio": 0.87,
+    "pe_ratio": 19.2,
+    "promoter_or_insider_holding_pct": 42.5,
+    "qtr_profit_var_pct": -107.1,
+    "qtr_sales_var_pct": 34.0,
+    "roce": 2.73,
+    "roe_pct": 75.7
   },
   "TRUALT": {
     "_scraped": "2026-10-19",
