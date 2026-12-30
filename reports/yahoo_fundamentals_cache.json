@@ -5527,5 +5527,24 @@
     "pe_ratio": 45.38374,
     "pb_ratio": 6.3021045,
     "peg_ratio": 0.77
+  },
+  "SDE.NS": {
+    "company_description": "Sagar Defence Engineering Limited designs, manufactures, and sells autonomous and unmanned systems across maritime, aerial and underwater domains. It offers unmanned marine surface vehicles, maritime spotter drones and personal aerial vehicles. The company primarily serves oil and gas, oceanographic data gathering, meteorology, monitoring, subsea communication, and shipping traffic management sectors. Sagar Defence Engineering Limited was founded in 2015 and is based in Pune, India.",
+    "website": "https://www.sagardefence.com",
+    "yahoo_sector": "Industrials",
+    "yahoo_industry": "Aerospace & Defense",
+    "promoter_or_insider_holding_pct": null,
+    "eps": null,
+    "gross_margin_pct": 61.46,
+    "operating_margin_pct": 43.94,
+    "net_margin_pct": 34.53,
+    "roe_pct": 24.44,
+    "debt_to_equity": 30.455,
+    "current_ratio": 4.57,
+    "quick_ratio": 3.357,
+    "free_cash_flow_cr": -212.81,
+    "pe_ratio": null,
+    "pb_ratio": null,
+    "peg_ratio": null
   }
 }
