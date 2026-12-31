@@ -1,8 +1,6 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "used": {
-    "gemini": 49,
-    "mistral": 800,
-    "deepseek": 50
+    "gemini": 36
   }
 }
