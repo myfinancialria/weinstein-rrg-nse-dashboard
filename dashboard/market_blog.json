@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01 03:02:36 IST",
-  "title": "Pre-market Technical Blog - 01 Jan 2027",
+  "generated_at": "2027-01-02 03:19:48 IST",
+  "title": "Pre-market Technical Blog - 02 Jan 2027",
   "headline": "Nifty pre-market bias is positive, with expected opening flat to mildly positive.",
   "probabilities": {
     "up": 49,
@@ -8,23 +8,23 @@
     "sideways": 9
   },
   "nifty": {
-    "close": 25078.65,
-    "change_5d_pct": -1.52,
-    "change_20d_pct": -3.15,
-    "ma20": 25647.22,
-    "ma50": 24894.37,
-    "ma200": 24026.97,
-    "rsi14": 25.25
+    "close": 25309.9,
+    "change_5d_pct": -0.85,
+    "change_20d_pct": -1.4,
+    "ma20": 25629.22,
+    "ma50": 24937.64,
+    "ma200": 24033.38,
+    "rsi14": 38.46
   },
   "cpr": {
-    "pivot": 25200.73,
-    "bc": 25139.69,
-    "tc": 25261.78,
-    "r1": 25374.22,
-    "r2": 25669.78,
-    "s1": 24905.17,
-    "s2": 24731.68,
-    "width_pct": 0.487
+    "pivot": 25221.63,
+    "bc": 25177.5,
+    "tc": 25265.77,
+    "r1": 25398.17,
+    "r2": 25486.43,
+    "s1": 25133.37,
+    "s2": 24956.83,
+    "width_pct": 0.349
   },
   "gift_nifty": {
     "level": null,
@@ -54,7 +54,7 @@
     {
       "name": "FTSE 100",
       "symbol": "^FTSE",
-      "level": 10960.29,
+      "level": 10960.3,
       "change_pct": 0.11
     },
     {
@@ -66,39 +66,39 @@
     {
       "name": "Hang Seng",
       "symbol": "^HSI",
-      "level": 22723.81,
-      "change_pct": 1.01
+      "level": 22773.48,
+      "change_pct": 0.22
     },
     {
       "name": "Shanghai",
       "symbol": "000001.SS",
-      "level": 3583.57,
-      "change_pct": 0.59
+      "level": 3610.97,
+      "change_pct": 0.76
     },
     {
       "name": "USD/INR",
       "symbol": "INR=X",
-      "level": 93.58,
-      "change_pct": 0.01
+      "level": 93.56,
+      "change_pct": -0.13
     },
     {
       "name": "Brent Crude",
       "symbol": "BZ=F",
-      "level": 90.16,
-      "change_pct": 3.6
+      "level": 90.33,
+      "change_pct": 3.79
     },
     {
       "name": "Gold",
       "symbol": "GC=F",
-      "level": 3584.8,
-      "change_pct": 1.45
+      "level": 3596.7,
+      "change_pct": 1.79
     }
   ],
   "pattern_notes": [
     "Nifty is below 20 DMA, above 50 DMA, and above 200 DMA.",
-    "Last 5-session return is -1.52%, while last 20-session return is -3.15%.",
-    "CPR width is 0.487%; a narrow CPR can support trend expansion, while a wide CPR can invite range-bound action.",
-    "Immediate bullish confirmation improves above TC 25261.78 and R1 25374.22; weakness increases below BC 25139.69 and S1 24905.17."
+    "Last 5-session return is -0.85%, while last 20-session return is -1.4%.",
+    "CPR width is 0.349%; a narrow CPR can support trend expansion, while a wide CPR can invite range-bound action.",
+    "Immediate bullish confirmation improves above TC 25265.77 and R1 25398.17; weakness increases below BC 25177.5 and S1 25133.37."
   ],
   "blog_sections": [
     {
@@ -107,7 +107,7 @@
     },
     {
       "heading": "Technical View For The Day",
-      "body": "Above CPR top 25261.78, buyers have better control and the first upside zones are 25374.22 and 25669.78. Below CPR bottom 25139.69, sellers gain control and downside zones are 24905.17 and 24731.68. A sustained move around pivot 25200.73 can mean a range day."
+      "body": "Above CPR top 25265.77, buyers have better control and the first upside zones are 25398.17 and 25486.43. Below CPR bottom 25177.5, sellers gain control and downside zones are 25133.37 and 24956.83. A sustained move around pivot 25221.63 can mean a range day."
     },
     {
       "heading": "What Can Make The Market Go Up",
@@ -121,23 +121,28 @@
   "leading_industries": [
     {
       "name": "2/3 Wheelers",
-      "rs_ratio": 100.35,
-      "rs_momentum": 101.05
+      "rs_ratio": 100.25,
+      "rs_momentum": 101.9
     },
     {
       "name": "Aerospace & Defense",
-      "rs_ratio": 100.6,
-      "rs_momentum": 102.6
+      "rs_ratio": 100.53,
+      "rs_momentum": 101.01
     },
     {
       "name": "Auto Components & Equipments",
-      "rs_ratio": 102.14,
-      "rs_momentum": 101.07
+      "rs_ratio": 101.95,
+      "rs_momentum": 100.38
+    },
+    {
+      "name": "Other Industrial Products",
+      "rs_ratio": 100.78,
+      "rs_momentum": 104.12
     },
     {
       "name": "Real Estate Investment Trusts (REITs)",
-      "rs_ratio": 100.21,
-      "rs_momentum": 103.59
+      "rs_ratio": 100.02,
+      "rs_momentum": 102.41
     }
   ],
   "fundamental_picks": [
@@ -192,13 +197,6 @@
   ],
   "recent_nifty": [
     {
-      "date": "2026-12-22",
-      "open": 25570.9,
-      "high": 25609.55,
-      "low": 25247.85,
-      "close": 25465.2
-    },
-    {
       "date": "2026-12-23",
       "open": 25409.6,
       "high": 25526.0,
@@ -232,6 +230,13 @@
       "high": 25496.3,
       "low": 25027.25,
       "close": 25078.65
+    },
+    {
+      "date": "2026-12-31",
+      "open": 25113.45,
+      "high": 25309.9,
+      "low": 25045.1,
+      "close": 25309.9
     }
   ],
   "disclaimer": "Educational market note only; not investment advice. Confirm price action after market open and manage risk."
